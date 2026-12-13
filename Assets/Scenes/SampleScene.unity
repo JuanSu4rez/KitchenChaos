@@ -940,6 +940,11 @@ MonoBehaviour:
   AmplitudeGain: 1
   FrequencyGain: 1
   m_NoiseOffsets: {x: 783.3271, y: 57.868378, z: -646.85913}
+--- !u!198 &461996246 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 4637187998183856909, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
+  m_PrefabInstance: {fileID: 1682074169}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &528755906
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1469,7 +1474,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f65ab2ba58da6723ea629ac158849a5f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  stepPreparationAllowed: {fileID: 11400000, guid: 6196ef983c7165226a08c84b5fe430fa, type: 2}
+  allowedIngredientContainerInteractions:
+  - _ingredientHolder: {fileID: 11400000, guid: 61415ca653aa9292c9e94331012ddf40, type: 2}
+    _allowedIngredients:
+    - {fileID: 11400000, guid: 415bf3cf863ff43f2ba035dfa87afec0, type: 2}
+    - {fileID: 11400000, guid: f3cddd68e6665fa97ad7d3a07ea8b6d8, type: 2}
+    - {fileID: 11400000, guid: e31eb5a3ce6742e818b67e1019458a41, type: 2}
+  - _ingredientHolder: {fileID: 11400000, guid: 4b8526ae297d0bae7a520e67528c918c, type: 2}
+    _allowedIngredients:
+    - {fileID: 11400000, guid: 213ceec1b875a4f81b38f732e0bda579, type: 2}
+  allowedCounterInteractions:
+  - _interactionCounter: {fileID: 1445899625}
+    _allowedIngredients:
+    - {fileID: 11400000, guid: a90253a578f3d4c438070c1818ee382d, type: 2}
+    - {fileID: 11400000, guid: 3eed2dbc8dd3788eca4739d60a61e75e, type: 2}
+    - {fileID: 11400000, guid: 46cb395486300c188b69da9400f3dea6, type: 2}
+    - {fileID: 11400000, guid: 6245a28868022756fa984c778bf7ecd8, type: 2}
 --- !u!1 &1097993967 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5076247993361202975, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
@@ -1717,6 +1737,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::_Project.Scripts.StoveCounter
   attachmentPoint: {fileID: 327670846}
   kitchenObject: {fileID: 0}
+  fireParticles: {fileID: 461996246}
   kitchenObjectSo: {fileID: 11400000, guid: 4b8526ae297d0bae7a520e67528c918c, type: 2}
 --- !u!1 &1415346799 stripped
 GameObject:
@@ -1748,6 +1769,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::_Project.Scripts.ChoppingBoardCounter
   attachmentPoint: {fileID: 1032960289}
   kitchenObject: {fileID: 0}
+  fireParticles: {fileID: 0}
   effortPerChop: 0.13
 --- !u!114 &1448396874 stripped
 MonoBehaviour:
@@ -1912,7 +1934,7 @@ GameObject:
   - component: {fileID: 1534445311}
   - component: {fileID: 1534445310}
   m_Layer: 0
-  m_Name: KitchenObjectsVisualManager
+  m_Name: IngredientTransformationManager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1930,10 +1952,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 28b8f5309e412c4898cc901dd0b5b5e6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Foo
-  ingredientPreparationVisualsList:
+  ingredientsTransformations:
   - {fileID: 11400000, guid: fad9cbda3390df3d9825bb052774a54d, type: 2}
   - {fileID: 11400000, guid: b98d6422e03b976fe83e143d8ab2761c, type: 2}
   - {fileID: 11400000, guid: eb601344b1f4f2c3f881ad726b4e2a38, type: 2}
+  - {fileID: 11400000, guid: 09e4e8981c06648dba1bc68a538effbc, type: 2}
+  - {fileID: 11400000, guid: 97b87a2b65a7c6281bd15870a94925d1, type: 2}
 --- !u!4 &1534445311
 Transform:
   m_ObjectHideFlags: 0
@@ -1967,6 +1991,10 @@ PrefabInstance:
       value: CounterStove
       objectReference: {fileID: 0}
     - target: {fileID: 2896662783679291047, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4010160694315980884, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}

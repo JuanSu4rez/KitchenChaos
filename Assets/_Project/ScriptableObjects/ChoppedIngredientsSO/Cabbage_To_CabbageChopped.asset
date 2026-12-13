@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8041ea7d93904cb9af1daa92fe5dc364, type: 3}
-  m_Name: Tomato
+  m_Name: Cabbage_To_CabbageChopped
   m_EditorClassIdentifier: Assembly-CSharp::_Project.Scripts.ChoppedIngredientsSO
   stepType: 1
-  ingredientInput: {fileID: 6722887764526131778, guid: 543381ca95455d886a54610ad4ff1a5d, type: 3}
-  ingredientOutput: {fileID: 6722887764526131778, guid: 8db35548a44ae43e89e5e6c65c7f4753, type: 3}
-  objectName: Tomato
+  ingredientInput: {fileID: 6722887764526131778, guid: 62c554adee8ddae18b6f30105d2be872, type: 3}
+  ingredientOutput: {fileID: 6722887764526131778, guid: 1b4ff2140adf2b3328d0d9adc2a6886a, type: 3}
+  objectName: Cabbage

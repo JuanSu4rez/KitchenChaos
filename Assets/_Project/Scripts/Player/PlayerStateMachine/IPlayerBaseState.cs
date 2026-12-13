@@ -6,8 +6,6 @@ namespace _Project.Scripts.PlayerStateMachine
     {
         public abstract void EnterState();
         public abstract void Update();
-        
-        public virtual void OnCollisionEnter() { }
     }
 }
 

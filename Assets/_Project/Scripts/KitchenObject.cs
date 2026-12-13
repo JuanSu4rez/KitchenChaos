@@ -16,14 +16,10 @@ namespace _Project.Scripts
         public void SetInteractableParent(IKitchenObjectParent interactable)
         {
             if (interactable.HasAnObject())
-            {
                 return;
-            }
             
             if (_interactableParent != null)
-            {
-               _interactableParent.ClearKitchenObject();
-            }
+                _interactableParent.ClearKitchenObject();
             
             _interactableParent = interactable;
             _interactableParent.SetKitchenObject(this);
@@ -33,11 +29,18 @@ namespace _Project.Scripts
             transform.localPosition = Vector3.zero;
         }
         
-        public void DestroySelf() {
+        public void ReleaseFromParent()
+        {
+            if (_interactableParent == null)
+                return;
+
             _interactableParent.ClearKitchenObject();
+            _interactableParent = null;
+        }
+
+        public void DestroySelf() {
+            ReleaseFromParent();
             Destroy(gameObject);
         }
-        
-        public IKitchenObjectParent GetParentObject() => _interactableParent;
     }
 }

@@ -10,7 +10,7 @@ namespace _Project.Scripts
         [SerializeField] private KitchenObjectSO kitchenObjectSo;
         public override void Interact(Player interactor)
         {
-            base.TransferKitchenObject(interactor);
+            TransferKitchenObject(interactor);
         }
     }
 }

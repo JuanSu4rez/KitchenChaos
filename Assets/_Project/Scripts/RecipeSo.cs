@@ -9,6 +9,6 @@ namespace _Project.Scripts
     {
         public string Name;
         public Sprite sprite;
-        public List<IngredientPreparationSteps> tasks;
+        public List<IngredientContainerInteractionsRules> tasks;
     }
 }

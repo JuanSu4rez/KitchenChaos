@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 459292847028346263}
   - component: {fileID: 8170091530538800606}
+  - component: {fileID: 8170091530538800607}
   m_Layer: 0
   m_Name: Frying Pan
   m_TagString: Untagged
@@ -47,9 +48,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 805a10f4f9af4b518dd3e7f75ffee85f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::_Project.Scripts.FryingPan
-  KitchenObjectSo: {fileID: 0}
-  attachmentPoint: {fileID: 2386660000561930459}
-  kitchenObject: {fileID: 0}
+  KitchenObjectSo: {fileID: 11400000, guid: 4b8526ae297d0bae7a520e67528c918c, type: 2}
+--- !u!114 &8170091530538800607
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 942497818238568237}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19a24a27ad724660bce0c5f97e49bf8b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::_Project.Scripts.IngredientsContainer
+  maxIngredients: 1
+  ingredientParentingPoint: {fileID: 2386660000561930459}
 --- !u!1 &3284806830618316115
 GameObject:
   m_ObjectHideFlags: 0
@@ -241,7 +254,7 @@ Transform:
   m_GameObject: {fileID: 4885071471551685547}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.036, z: 0}
+  m_LocalPosition: {x: 0, y: 0.0576, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

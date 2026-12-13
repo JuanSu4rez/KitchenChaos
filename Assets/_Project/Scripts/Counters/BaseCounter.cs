@@ -1,13 +1,14 @@
 using System;
 using UnityEngine;
+using static _Project.Scripts.KitchenObjectInteractionResolver;
 
 namespace _Project.Scripts
 {
-    public abstract class BaseCounter : MonoBehaviour, IInteractable, IKitchenObjectParent
+    public abstract class BaseCounter : MonoBehaviour, IInteractable, IKitchenObjectParent, ICanStartAFire
     {
         [SerializeField] private Transform attachmentPoint;
         [SerializeField] private KitchenObject kitchenObject;
-       
+        [SerializeField] private ParticleSystem fireParticles;
         
         public void TransferKitchenObject(Player interactor)
         {
@@ -27,29 +28,10 @@ namespace _Project.Scripts
                 interactor.GetKitchenObject().SetInteractableParent(this);
                 return;
             }
-
-            //Both have an object, check if they can be combined
-            Debug.Log("Resolving interaction between " + GetKitchenObject().name + " and " + interactor.GetKitchenObject().name);
+            
             ResolveInteraction(GetKitchenObject(), interactor.GetKitchenObject());
-            
-            // _ = ResolveInteraction(interactor.GetKitchenObject(), GetKitchenObject());
         }
-
-        private void ResolveInteraction(KitchenObject objOnCounter, KitchenObject playerObj)
-        {
-            
-            if (objOnCounter is CookWare cookWare && playerObj is Ingredient ingredient)
-            {
-                cookWare.AddIngredient(ingredient);
-                return;
-            }
-            
-            // if (objOnCounter is Ingredient counterIngredient && playerObj is CookWare playerCookWare)
-            // {
-            //     playerCookWare.SetKitchenObject(counterIngredient);
-            //     return;
-            // }   
-        }
+ 
 
         public Transform GetParentingPoint() => attachmentPoint;
 
@@ -68,9 +50,14 @@ namespace _Project.Scripts
         public bool HasAnObject() => kitchenObject != null;
 
         public abstract void Interact(Player interactor);
+
+        public void StartFire()
+        {
+            fireParticles.gameObject.SetActive(true);
+            fireParticles.Play();
+        } 
         
-        private void AddIngredientFromPlayerToCookWareOnCounter(){}
+        public void StopFire() => fireParticles.Stop();
         
-        private void AddIngredientFromCookWareOnCounterToPlayer(){}
     }
 }

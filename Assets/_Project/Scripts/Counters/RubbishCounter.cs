@@ -13,12 +13,12 @@ public class RubbishCounter : BaseCounter
             ingredient.DestroySelf();
         }
         
-        if(interactor.GetKitchenObject() is CookWare cookware)
+        if(interactor.GetKitchenObject() is Cookware cookware)
         {
-            if(cookware.GetKitchenObject() is Ingredient ingredientInCookware)
-            {
-                ingredientInCookware.DestroySelf();
-            }
+            // if(cookware.GetKitchenObject() is Ingredient ingredientInCookware)
+            // {
+            //     ingredientInCookware.DestroySelf();
+            // }
         }
     }
 }
