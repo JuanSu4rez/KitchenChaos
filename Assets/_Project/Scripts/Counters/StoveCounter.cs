@@ -1,4 +1,3 @@
-using System;
 using UnityEngine;
 
 namespace _Project.Scripts
@@ -13,11 +12,8 @@ namespace _Project.Scripts
         
         private void SpawnFryingPan()
         {
-            if (GetKitchenObject() != null)
+            if (kitchenObjectSo is null)
                 return;
-            
-            if(kitchenObjectSo.prefab.GetComponent(typeof(Cookware)) == null)
-                throw new Exception("Prefab is not a Cookware");
             
             Transform kitchenObjectTransform = Instantiate(kitchenObjectSo.prefab, GetParentingPoint());
             kitchenObjectTransform.GetComponent<KitchenObject>().SetInteractableParent(this);
@@ -34,6 +30,7 @@ namespace _Project.Scripts
                 InductHeat(cookware);
                 
             }
+            base.Update();
         }
     }
 }

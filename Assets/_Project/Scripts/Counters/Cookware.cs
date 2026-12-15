@@ -7,7 +7,7 @@ namespace _Project.Scripts
     {
         ICanStartAFire heatSource;
         private void Start() => ((CookingTask)KitchenTask).OnCookingStageChangedEventHandler += OnCookingStageChanged;
-        public void AddHeat(float heatAmount, ICanStartAFire heatSource)
+        public virtual void AddHeat(float heatAmount, ICanStartAFire heatSource)
         {
             if (!HasAnyIngredients())
                 return;

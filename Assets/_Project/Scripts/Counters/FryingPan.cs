@@ -1,29 +1,34 @@
+
+using System;
 using UnityEngine;
-using static IngredientTransformationManager;
 
 namespace _Project.Scripts
 {
     public class FryingPan : Cookware
     {
+        [SerializeField] private ParticleSystem sizzlingParticles;
+        
         public void Awake()
         {
             base.Awake();
             KitchenTask = new FryingTask();
+            sizzlingParticles.gameObject.SetActive(false);
+            sizzlingParticles.Stop();
         }
-
         
-
-
-        // protected void ReplaceCookedIngredient(Ingredient currentIngredient, CookingTask.CookingStages stage)
+        // public override void AddHeat(float heatAmount, ICanStartAFire heatSource)
         // {
-        //     //TODO - replace with GetCookedPrefab
-        //     if(GetManuallyPreparedPrefab(currentIngredient.GetKitchenObjectSo(),  KitchenTask.Type) is not Transform outputPrefab) 
+        //     if (!HasAnyIngredients())
         //         return;
+        //
+        //     if (!sizzlingParticles.gameObject.activeSelf)
+        //     {
+        //         sizzlingParticles.gameObject.SetActive(true);
+        //         sizzlingParticles.Play();
+        //     }
         //     
-        //     currentIngredient.DestroySelf();
-        //     var processedIngredient = Instantiate(outputPrefab, GetParentingPoint(), false);
-        //     IngredientsContainer.GetIngredients().Add(processedIngredient.GetComponent<Ingredient>());
-        //     processedIngredient.GetComponent<KitchenObject>().transform.parent = GetParentingPoint();
+        //     base.AddHeat(heatAmount, heatSource);
         // }
+
     }
 }

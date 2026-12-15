@@ -60,6 +60,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ContainerCounterPatty
       objectReference: {fileID: 0}
+    - target: {fileID: 6869607775937389032, guid: 934002cc4e8c51dfa9a0ae11e92957d3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6987564585515104849, guid: 934002cc4e8c51dfa9a0ae11e92957d3, type: 3}
       propertyPath: m_Sprite
       value: 
