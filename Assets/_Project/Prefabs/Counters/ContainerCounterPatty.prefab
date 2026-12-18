@@ -68,8 +68,37 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 21300000, guid: aa1bacc24dde76e47b2ec0dd4e82385b, type: 3}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5343630767448007379, guid: 934002cc4e8c51dfa9a0ae11e92957d3, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5535476963265235179, guid: 934002cc4e8c51dfa9a0ae11e92957d3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6767111879832886547}
   m_SourcePrefab: {fileID: 100100000, guid: 934002cc4e8c51dfa9a0ae11e92957d3, type: 3}
+--- !u!1 &2599011770166239316 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5535476963265235179, guid: 934002cc4e8c51dfa9a0ae11e92957d3, type: 3}
+  m_PrefabInstance: {fileID: 7548171063068797119}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6767111879832886547
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2599011770166239316}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67fa7f4af95cfb0659720b54ad67f82d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::_Project.Scripts.Flammable
+  fireParticles: {fileID: 2897662640820584948}
+  propagationDelay: 5
+  propagationDistance: 1
+--- !u!198 &2897662640820584948 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 4681189750941493579, guid: 934002cc4e8c51dfa9a0ae11e92957d3, type: 3}
+  m_PrefabInstance: {fileID: 7548171063068797119}
+  m_PrefabAsset: {fileID: 0}

@@ -302,11 +302,6 @@ ParticleSystem:
   m_CorrespondingSourceObject: {fileID: 7332808804203087587, guid: 81c1745324805b98fbfa6d15572f6e8b, type: 3}
   m_PrefabInstance: {fileID: 362686312}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &164848282 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3549929324626498549, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-  m_PrefabInstance: {fileID: 250218449}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &250218449
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -315,10 +310,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 99232823936498276, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-      propertyPath: mode
-      value: 2
-      objectReference: {fileID: 0}
     - target: {fileID: 400430003811508990, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4.5
@@ -359,42 +350,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 697163934855608092, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3301765775182152692, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-      propertyPath: m_PresetInfoIsWorld
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3549929324626498549, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3694947058680103889, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-      propertyPath: _interactable
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 3694947058680103889, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-      propertyPath: progressSourceObject
-      value: 
-      objectReference: {fileID: 606226509}
-    - target: {fileID: 4621030993299451426, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6080399934102589644, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6080399934102589644, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7651236180100033712, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-      propertyPath: secondaryInteraction
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 8077333069762762152, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
       propertyPath: m_Name
       value: ChoppingCounter
@@ -402,24 +357,8 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 8077333069762762152, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1445899625}
-    - targetCorrespondingSourceObject: {fileID: 5076247993361202975, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1097993969}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
---- !u!198 &250218450 stripped
-ParticleSystem:
-  m_CorrespondingSourceObject: {fileID: 2062924821020971430, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-  m_PrefabInstance: {fileID: 250218449}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &327670846 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 6374692185990873042, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
-  m_PrefabInstance: {fileID: 1682074169}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -966,11 +905,6 @@ MonoBehaviour:
   AmplitudeGain: 1
   FrequencyGain: 1
   m_NoiseOffsets: {x: 783.3271, y: 57.868378, z: -646.85913}
---- !u!198 &461996246 stripped
-ParticleSystem:
-  m_CorrespondingSourceObject: {fileID: 4637187998183856909, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
-  m_PrefabInstance: {fileID: 1682074169}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &528755906
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -979,14 +913,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1188511361869012505, guid: 8331b8b93b912e8dd8b5c4cf11bcf20b, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3916089079753513531, guid: 8331b8b93b912e8dd8b5c4cf11bcf20b, type: 3}
-      propertyPath: visualGameObject
-      value: 
-      objectReference: {fileID: 528755907}
     - target: {fileID: 4455204255421222228, guid: 8331b8b93b912e8dd8b5c4cf11bcf20b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3
@@ -1031,16 +957,15 @@ PrefabInstance:
       propertyPath: m_Name
       value: ClearCounter (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 7188290277752041200, guid: 8331b8b93b912e8dd8b5c4cf11bcf20b, type: 3}
+      propertyPath: kitchenObjectSo
+      value: 
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8331b8b93b912e8dd8b5c4cf11bcf20b, type: 3}
---- !u!1 &528755907 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1188511361869012505, guid: 8331b8b93b912e8dd8b5c4cf11bcf20b, type: 3}
-  m_PrefabInstance: {fileID: 528755906}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &534970286
 GameObject:
   m_ObjectHideFlags: 0
@@ -1072,22 +997,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1203982725}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &564047599 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5712731546708578529, guid: 9e8892183559a06bb817534715e9e9b9, type: 3}
-  m_PrefabInstance: {fileID: 1709504707}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 39097b2896cb48498369f40ced44c110, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::_Project.Scripts.ContainerCounter
---- !u!1 &606226509 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8077333069762762152, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-  m_PrefabInstance: {fileID: 250218449}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &622302837
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1166,14 +1075,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 194355187510564854, guid: 81c1745324805b98fbfa6d15572f6e8b, type: 3}
-      propertyPath: fireParticles
-      value: 
-      objectReference: {fileID: 1250965008}
-    - target: {fileID: 1771439543795412746, guid: 81c1745324805b98fbfa6d15572f6e8b, type: 3}
-      propertyPath: selectedCounter
-      value: 
-      objectReference: {fileID: 1026336996}
     - target: {fileID: 2049887873604702229, guid: 81c1745324805b98fbfa6d15572f6e8b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3
@@ -1217,10 +1118,6 @@ PrefabInstance:
     - target: {fileID: 7630300081018152771, guid: 81c1745324805b98fbfa6d15572f6e8b, type: 3}
       propertyPath: m_Name
       value: ContainerCounterBread
-      objectReference: {fileID: 0}
-    - target: {fileID: 8818061708866260544, guid: 81c1745324805b98fbfa6d15572f6e8b, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1350,7 +1247,7 @@ PrefabInstance:
     - target: {fileID: 7188290277752041200, guid: 8331b8b93b912e8dd8b5c4cf11bcf20b, type: 3}
       propertyPath: kitchenObjectSo
       value: 
-      objectReference: {fileID: 11400000, guid: d6df6e348dede714aba87ecb7c59ccd1, type: 2}
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1429,6 +1326,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ClearCounter (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 7188290277752041200, guid: 8331b8b93b912e8dd8b5c4cf11bcf20b, type: 3}
+      propertyPath: kitchenObjectSo
+      value: 
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1438,43 +1339,6 @@ PrefabInstance:
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1188511361869012505, guid: 8331b8b93b912e8dd8b5c4cf11bcf20b, type: 3}
   m_PrefabInstance: {fileID: 944780089}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &956192025 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5970901405782979868, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
-  m_PrefabInstance: {fileID: 1682074169}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &956192027
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 956192025}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 31dcd86baa204062eaea72242e2276e7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SelectedCounterVisual
-  selectedCounter: {fileID: 1308946206}
-  visualGameObjects:
-  - {fileID: 1560719507}
-  - {fileID: 1755142552}
---- !u!114 &1026336996 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 194355187510564854, guid: 81c1745324805b98fbfa6d15572f6e8b, type: 3}
-  m_PrefabInstance: {fileID: 628886378}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 39097b2896cb48498369f40ced44c110, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::_Project.Scripts.ContainerCounter
---- !u!4 &1032960289 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 3128671917565981257, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-  m_PrefabInstance: {fileID: 250218449}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1073041202
 GameObject:
@@ -1543,28 +1407,6 @@ MonoBehaviour:
     - {fileID: 11400000, guid: 3eed2dbc8dd3788eca4739d60a61e75e, type: 2}
     - {fileID: 11400000, guid: 46cb395486300c188b69da9400f3dea6, type: 2}
     - {fileID: 11400000, guid: 6245a28868022756fa984c778bf7ecd8, type: 2}
---- !u!1 &1097993967 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5076247993361202975, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-  m_PrefabInstance: {fileID: 250218449}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1097993969
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1097993967}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 31dcd86baa204062eaea72242e2276e7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SelectedCounterVisual
-  selectedCounter: {fileID: 1445899625}
-  visualGameObjects:
-  - {fileID: 1415346799}
-  - {fileID: 164848282}
-  - {fileID: 2073737296}
 --- !u!1 &1157551995
 GameObject:
   m_ObjectHideFlags: 0
@@ -1604,14 +1446,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 860284869700290736, guid: 0b945ad516aae4696bb11751e1ee7524, type: 3}
-      propertyPath: fireParticles
-      value: 
-      objectReference: {fileID: 1924326981}
-    - target: {fileID: 1285583516984291404, guid: 0b945ad516aae4696bb11751e1ee7524, type: 3}
-      propertyPath: selectedCounter
-      value: 
-      objectReference: {fileID: 1448396874}
     - target: {fileID: 1526878249293287251, guid: 0b945ad516aae4696bb11751e1ee7524, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.5
@@ -1656,20 +1490,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: ContainerCounterCabbage
       objectReference: {fileID: 0}
-    - target: {fileID: 8296239522321125638, guid: 0b945ad516aae4696bb11751e1ee7524, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0b945ad516aae4696bb11751e1ee7524, type: 3}
---- !u!198 &1200094166 stripped
-ParticleSystem:
-  m_CorrespondingSourceObject: {fileID: 2897662640820584948, guid: 9e8892183559a06bb817534715e9e9b9, type: 3}
-  m_PrefabInstance: {fileID: 1709504707}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1203982723
 GameObject:
   m_ObjectHideFlags: 0
@@ -1719,11 +1544,6 @@ Transform:
   - {fileID: 534970287}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!198 &1250965008 stripped
-ParticleSystem:
-  m_CorrespondingSourceObject: {fileID: 7332808804203087587, guid: 81c1745324805b98fbfa6d15572f6e8b, type: 3}
-  m_PrefabInstance: {fileID: 628886378}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1276150333
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1784,39 +1604,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 408732794}
   m_SourcePrefab: {fileID: 100100000, guid: 1c5dda3c7cd3cf742afcade5419faeab, type: 3}
---- !u!1 &1276813873 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1188511361869012505, guid: 8331b8b93b912e8dd8b5c4cf11bcf20b, type: 3}
-  m_PrefabInstance: {fileID: 1456086510}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &1308946203 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 217371169132288051, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
-  m_PrefabInstance: {fileID: 1682074169}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1308946206
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1308946203}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f21426e2bcbf4d2ba7f1265702bced52, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::_Project.Scripts.StoveCounter
-  attachmentPoint: {fileID: 327670846}
-  kitchenObject: {fileID: 0}
-  fireParticles: {fileID: 461996246}
-  firePropagationDelay: 5
-  isOnFire: 0
-  kitchenObjectSo: {fileID: 11400000, guid: 4b8526ae297d0bae7a520e67528c918c, type: 2}
---- !u!1 &1415346799 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 697163934855608092, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-  m_PrefabInstance: {fileID: 250218449}
-  m_PrefabAsset: {fileID: 0}
 --- !u!114 &1425126339 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 544801544538916861, guid: 78074e0264c1154b3b6598b914b99c9b, type: 3}
@@ -1828,35 +1615,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7533e9a25e908abe3915e297068ca23d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RubbishCounter
---- !u!114 &1445899625
+--- !u!114 &1445899625 stripped
 MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 2770795139344982696, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
+  m_PrefabInstance: {fileID: 250218449}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 606226509}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e85c65e46c62411381eb1d09646f7a7b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::_Project.Scripts.ChoppingBoardCounter
-  attachmentPoint: {fileID: 1032960289}
-  kitchenObject: {fileID: 0}
-  fireParticles: {fileID: 250218450}
-  firePropagationDelay: 5
-  isOnFire: 0
-  effortPerChop: 0.13
---- !u!114 &1448396874 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 860284869700290736, guid: 0b945ad516aae4696bb11751e1ee7524, type: 3}
-  m_PrefabInstance: {fileID: 1197947315}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 39097b2896cb48498369f40ced44c110, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::_Project.Scripts.ContainerCounter
 --- !u!1001 &1456086510
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1865,14 +1634,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1188511361869012505, guid: 8331b8b93b912e8dd8b5c4cf11bcf20b, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3916089079753513531, guid: 8331b8b93b912e8dd8b5c4cf11bcf20b, type: 3}
-      propertyPath: visualGameObject
-      value: 
-      objectReference: {fileID: 1276813873}
     - target: {fileID: 4455204255421222228, guid: 8331b8b93b912e8dd8b5c4cf11bcf20b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6
@@ -1917,14 +1678,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: ClearCounter
       objectReference: {fileID: 0}
-    - target: {fileID: 7188290277752041200, guid: 8331b8b93b912e8dd8b5c4cf11bcf20b, type: 3}
-      propertyPath: kitchenObject
-      value: 
-      objectReference: {fileID: 8170091530538800606, guid: 61fd8ecfe45b9da01949a8b1615b0cbd, type: 3}
-    - target: {fileID: 7188290277752041200, guid: 8331b8b93b912e8dd8b5c4cf11bcf20b, type: 3}
-      propertyPath: kitchenObjectSo
-      value: 
-      objectReference: {fileID: 11400000, guid: d6df6e348dede714aba87ecb7c59ccd1, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1938,14 +1691,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 407002015030176361, guid: e7734a932eaccd556974194474307f89, type: 3}
-      propertyPath: fireParticles
-      value: 
-      objectReference: {fileID: 1473083589}
-    - target: {fileID: 407002015030176361, guid: e7734a932eaccd556974194474307f89, type: 3}
-      propertyPath: kitchenObjectSo
-      value: 
-      objectReference: {fileID: 11400000, guid: 3eed2dbc8dd3788eca4739d60a61e75e, type: 2}
     - target: {fileID: 1974020326710406538, guid: e7734a932eaccd556974194474307f89, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.5
@@ -1986,44 +1731,15 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2270625443108278933, guid: e7734a932eaccd556974194474307f89, type: 3}
-      propertyPath: selectedCounter
-      value: 
-      objectReference: {fileID: 1492045291}
-    - target: {fileID: 2748380435391380195, guid: e7734a932eaccd556974194474307f89, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3424567083977993450, guid: e7734a932eaccd556974194474307f89, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 7994960612509031132, guid: e7734a932eaccd556974194474307f89, type: 3}
       propertyPath: m_Name
       value: ContainerCounterCheese
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects:
-    - {fileID: 3424567083977993450, guid: e7734a932eaccd556974194474307f89, type: 3}
+    m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e7734a932eaccd556974194474307f89, type: 3}
---- !u!198 &1473083589 stripped
-ParticleSystem:
-  m_CorrespondingSourceObject: {fileID: 3955249201744543213, guid: e7734a932eaccd556974194474307f89, type: 3}
-  m_PrefabInstance: {fileID: 1473083588}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1492045291 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 407002015030176361, guid: e7734a932eaccd556974194474307f89, type: 3}
-  m_PrefabInstance: {fileID: 1473083588}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 39097b2896cb48498369f40ced44c110, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::_Project.Scripts.ContainerCounter
 --- !u!1 &1534445309
 GameObject:
   m_ObjectHideFlags: 0
@@ -2074,11 +1790,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1560719507 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2896662783679291047, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
-  m_PrefabInstance: {fileID: 1682074169}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1682074169
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2090,26 +1801,6 @@ PrefabInstance:
     - target: {fileID: 217371169132288051, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
       propertyPath: m_Name
       value: CounterStove
-      objectReference: {fileID: 0}
-    - target: {fileID: 2896662783679291047, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4010160694315980884, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4139283322071616891, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5886882923104202073, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5970901405782979868, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8544083561754718053, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2152,16 +1843,9 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects:
-    - {fileID: 8240311429358476720, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
+    m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 217371169132288051, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1308946206}
-    - targetCorrespondingSourceObject: {fileID: 5970901405782979868, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 956192027}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
 --- !u!1001 &1709504707
 PrefabInstance:
@@ -2175,10 +1859,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: ContainerCounterPatty
       objectReference: {fileID: 0}
-    - target: {fileID: 5712731546708578529, guid: 9e8892183559a06bb817534715e9e9b9, type: 3}
-      propertyPath: fireParticles
-      value: 
-      objectReference: {fileID: 1200094166}
     - target: {fileID: 5874774436699117314, guid: 9e8892183559a06bb817534715e9e9b9, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.5
@@ -2219,30 +1899,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 6152098447062771741, guid: 9e8892183559a06bb817534715e9e9b9, type: 3}
-      propertyPath: selectedCounter
-      value: 
-      objectReference: {fileID: 564047599}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9e8892183559a06bb817534715e9e9b9, type: 3}
---- !u!1 &1755142552 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5886882923104202073, guid: 76f2d9e02a69c54ceb5155f12f476649, type: 3}
-  m_PrefabInstance: {fileID: 1682074169}
-  m_PrefabAsset: {fileID: 0}
---- !u!198 &1924326981 stripped
-ParticleSystem:
-  m_CorrespondingSourceObject: {fileID: 7818665965374314917, guid: 0b945ad516aae4696bb11751e1ee7524, type: 3}
-  m_PrefabInstance: {fileID: 1197947315}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &2073737296 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4621030993299451426, guid: 055af5a9edc899f26bc59b151d173a48, type: 3}
-  m_PrefabInstance: {fileID: 250218449}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2104388916
 GameObject:
   m_ObjectHideFlags: 0

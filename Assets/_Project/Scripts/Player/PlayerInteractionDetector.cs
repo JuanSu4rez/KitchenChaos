@@ -20,7 +20,10 @@ namespace _Project.Scripts
             }
 
             const float interactionDistance = 1.5f;
-            if (Physics.Raycast(player.transform.position, player.GetLastInteractDirection(), out RaycastHit hit, interactionDistance))
+            bool didHit = Physics.Raycast(player.transform.position, player.GetLastInteractDirection(), out RaycastHit hit, interactionDistance);
+            Debug.DrawRay(player.transform.position, player.GetLastInteractDirection() * interactionDistance, didHit ? Color.green : Color.red);
+
+            if (didHit)
             {
                 if (hit.transform.TryGetComponent(out IInteractable interactable))
                 {

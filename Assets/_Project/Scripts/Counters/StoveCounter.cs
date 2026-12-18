@@ -4,6 +4,8 @@ namespace _Project.Scripts
 {
     public class StoveCounter : BaseCounter
     {
+        private Flammable _flammable;
+
         //Initial cookware to spawn on the stove counter
         [SerializeField] private KitchenObjectSO kitchenObjectSo;
 
@@ -21,16 +23,14 @@ namespace _Project.Scripts
 
         public override void Interact(Player interactor) => TransferKitchenObject(interactor);
         
-        private void InductHeat(Cookware cookware) => cookware.AddHeat(0.12f * Time.deltaTime, this);
+        private void InductHeat(Cookware cookware) => cookware.AddHeat(0.12f * Time.deltaTime, _flammable);
+
+        private void Awake() => _flammable = GetComponent<Flammable>();
 
         public void Update()
         {
             if (GetKitchenObject() is Cookware cookware)
-            {
                 InductHeat(cookware);
-                
-            }
-            base.Update();
         }
     }
 }

@@ -5053,7 +5053,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4455204255421222228, guid: c66d413b808d94dbeb0dc5b88afe6c09, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -3
       objectReference: {fileID: 0}
     - target: {fileID: 4455204255421222228, guid: c66d413b808d94dbeb0dc5b88afe6c09, type: 3}
       propertyPath: m_LocalPosition.y
@@ -5061,7 +5061,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4455204255421222228, guid: c66d413b808d94dbeb0dc5b88afe6c09, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4455204255421222228, guid: c66d413b808d94dbeb0dc5b88afe6c09, type: 3}
       propertyPath: m_LocalRotation.w
@@ -5111,6 +5111,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5207005578116643330, guid: c66d413b808d94dbeb0dc5b88afe6c09, type: 3}
       insertIndex: -1
       addedObject: {fileID: 194355187510564854}
+    - targetCorrespondingSourceObject: {fileID: 5207005578116643330, guid: c66d413b808d94dbeb0dc5b88afe6c09, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8006784790586379643}
   m_SourcePrefab: {fileID: 100100000, guid: c66d413b808d94dbeb0dc5b88afe6c09, type: 3}
 --- !u!4 &2049887873604702229 stripped
 Transform:
@@ -5141,10 +5144,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::_Project.Scripts.ContainerCounter
   attachmentPoint: {fileID: 3645505941677506722}
   kitchenObject: {fileID: 0}
-  fireParticles: {fileID: 0}
-  firePropagationDelay: 5
-  isOnFire: 0
   kitchenObjectSo: {fileID: 11400000, guid: 61415ca653aa9292c9e94331012ddf40, type: 2}
+--- !u!114 &8006784790586379643
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7630300081018152771}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67fa7f4af95cfb0659720b54ad67f82d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::_Project.Scripts.Flammable
+  fireParticles: {fileID: 7332808804203087587}
+  propagationDelay: 5
+  propagationDistance: 1
 --- !u!1001 &8749748203510089723
 PrefabInstance:
   m_ObjectHideFlags: 0
